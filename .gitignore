@@ -362,3 +362,7 @@ MigrationBackup/
 FodyWeavers.xsd
 
 API.cs
+
+# Rust build output
+/target/
+!src/win32/
